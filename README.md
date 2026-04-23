@@ -1,10 +1,5 @@
 - 👋 Hi, I’m <a href="https://github.com/doublev2906">@doublev2906</a> (a.k.a <a href="https://github.com/doublev2906">@Vanvu</a>)
 <br>
-<p align="center">
-  <a href="https://app.daily.dev/doublev2906">
-    <img src="https://api.daily.dev/devcards/973512fc4b2940248b19a0c50df3fb74.png?r=v25" width="250" alt="AAAAAAAAAAAAA"/>
-  </a>
-</p>
 <br/>
 <br/>
 <br/>
